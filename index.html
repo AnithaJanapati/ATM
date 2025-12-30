@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATM Machine</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            text-align: center;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            width: 300px;
+            margin: auto;
+            margin-top: 50px;
+            border-radius: 10px;
+        }
+        input, button {
+            margin: 5px;
+            padding: 8px;
+            width: 90%;
+        }
+        h2 {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>ATM Machine</h1>
+
+    <form method="post">
+        <input type="text" name="pin" placeholder="Enter PIN" required>
+
+        <input type="number" name="amount" placeholder="Enter Amount">
+
+        <button name="action" value="generate">Generate PIN</button>
+        <button name="action" value="deposit">Deposit</button>
+        <button name="action" value="withdraw">Withdraw</button>
+        <button name="action" value="balance">Check Balance</button>
+    </form>
+
+    <h2>{{ message }}</h2>
+</div>
+
+</body>
+</html>
